@@ -1,5 +1,3 @@
-<br />
-
 # Merhaba, ben Serra Tereci
 
 Samsun Ergoterapist
